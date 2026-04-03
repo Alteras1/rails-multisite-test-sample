@@ -24,6 +24,11 @@
   </head>
 
   <body>
+    <h1>Testing</h1>
+    <%# <%= debug request.env.keys %> %>
+    <%= debug request.env.slice(*%w(SERVER_NAME SERVER_PORT SCRIPT_NAME PATH_INFO REQUEST_PATH)) %>
+    <br/>
+    <p>Relative URL Root: '<%= ActionController::Base.config.relative_url_root %>'</p>
     <%= yield %>
   </body>
 </html>
