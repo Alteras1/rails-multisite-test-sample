@@ -11,6 +11,10 @@ module Testing
     # Initialize configuration defaults for originally generated Rails version.
     config.load_defaults 8.1
 
+    multisite_config_path = "config/multisite.yml"
+    config.multisite_config_path = File.absolute_path(multisite_config_path, Rails.root)
+    config.multisite_default_path_prefix = "/main"
+
     # Please, add to the `ignore` list any other `lib` subdirectories that do
     # not contain `.rb` files, or that should not be reloaded or eager loaded.
     # Common ones are `templates`, `generators`, or `middleware`, for example.

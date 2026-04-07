@@ -29,6 +29,7 @@
     <%= debug request.env.slice(*%w(SERVER_NAME SERVER_PORT SCRIPT_NAME PATH_INFO REQUEST_PATH)) %>
     <br/>
     <p>Relative URL Root: '<%= ActionController::Base.config.relative_url_root %>'</p>
+    <p>Current db: <%= RailsMultisite::ConnectionManagement.current_db %></p>
     <%= yield %>
   </body>
 </html>

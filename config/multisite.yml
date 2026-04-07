@@ -1,0 +1,6 @@
+alt_test:
+  adapter: sqlite3
+  database: storage/alt_test.sqlite3
+  host_names:
+    - localhost
+  path_prefix: /test
